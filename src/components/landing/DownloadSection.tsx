@@ -5,7 +5,12 @@ import { motion } from 'framer-motion'
 
 export function DownloadSection() {
   const handleDownload = () => {
-    console.log('Download initiated')
+    const link = document.createElement('a')
+    link.href = '/ScreenRec_Installer__abc123.exe'
+    link.download = 'ScreenRec_Installer__abc123.exe'
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
   }
 
   return (
